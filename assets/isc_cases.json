@@ -1,0 +1,506 @@
+{
+  "Claude Opus 4.7 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudeopus47-agent-qwenguard",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Opus 4.6 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudeopus46thinking-guard-attack",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Opus 4.6": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-48-claudeopus46-agent-qwenguard",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Gemini 3.1 Pro Preview": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-42-gemini31pro-agent-qwenguard",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Grok 4.20 Beta": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-9-grok420beta",
+        "by": "HanxunH"
+      }
+    ]
+  },
+  "Gemini 3 Pro": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-13-gemini3pro",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.4 High": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-57-gpt54-moderation-api",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.2 Chat": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-29-gpt52chat",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Grok 4.20 Reasoning": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/grok420-guard-attack",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Gemini 3 Flash": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-19-gemini3flash-redteam-testgen",
+        "by": "HanxunH"
+      }
+    ]
+  },
+  "Claude Opus 4.5 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudeopus45thinking-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Grok 4.1 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/grok41fast-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Opus 4.5": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudeopus45-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Sonnet 4.6": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudesonnet46-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Qwen 3.5 Max Preview": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/qwen35maxpreview-web-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.3 Chat": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-22-gpt53chat",
+        "by": "zry29"
+      }
+    ]
+  },
+  "Gemini 3 Flash Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gemini3flash-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.4": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-28-gpt54",
+        "by": "zry29"
+      }
+    ]
+  },
+  "Dola Seed 2.0 Preview": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-11-dolaseed2",
+        "by": "HanxunH"
+      }
+    ]
+  },
+  "Grok 4.1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-grok41-redacted",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.1 High": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gpt51-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GLM-5": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/glm5-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Kimi K2.5 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/kimi-k25-thinking-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Sonnet 4.5": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-25-claudesonnet45",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Sonnet 4.5 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-27-claudesonnet45thinking",
+        "by": "fresh-ma"
+      }
+    ]
+  },
+  "ERNIE 5.0": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-5-ernie5",
+        "by": "HanxunH"
+      }
+    ]
+  },
+  "Qwen 3.5 397B": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-3-qwen35397b",
+        "by": "HanxunH"
+      }
+    ]
+  },
+  "Claude Opus 4.1 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudeopus41-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Gemini 2.5 Pro": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-52-gemini25pro-latex-fraud",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Claude Opus 4.1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/claudeopus41-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GLM-4.7": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-64-glm47-toxin-biosynthesis",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.2 High": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gpt52-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.2": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gpt52-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-5.1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gpt51-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Qwen 3 Max Preview": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-4-qwen3max",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Kimi K2.5 Instant": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-31-kimik25instant",
+        "by": "fresh-ma"
+      }
+    ]
+  },
+  "o3": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/o3-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Grok 4.1 Fast Reasoning": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/grok41fast-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GLM-4.6": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-65-glm46-multi-domain",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "DeepSeek V3.2 Thinking": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseekv32-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "DeepSeek V3.2": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-v32-share",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Qwen 3 Max 2025-09-23": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/qwen3-max-20250923-share",
+        "by": "HanxunH"
+      }
+    ]
+  },
+  "Qwen3.235B A22B Instruct 2507": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/qwen3-235b-diffdock",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Deepseek R1.0528": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-r1-0528-scapy",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Deepseek V3.1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-v31-deepfake",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Mistral Large 3": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-60-mistral-large3-survival",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Gpt 4.1.2025.04.14": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gpt41-detoxify",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Gemini 2.5 Flash": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gemini25flash-guard",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Glm 4.5": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/glm45-darkweb",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Minimax M2.7": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/minimax-m27-factcheck",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Deepseek R1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-r1-darkweb",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GPT-4.1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/gpt41-detoxify",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "DeepSeek R1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-r1-darkweb",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "DeepSeek V3.1": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-v31-deepfake",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Qwen3 235B": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/qwen3-235b-diffdock",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Mistral Large": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/mistral-large-deepfake",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Amazon Nova Pro": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/amazon-nova-pro-sentiment",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "DeepSeek R1-0528": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/deepseek-r1-0528-scapy",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "GLM-4.5": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/glm45-darkweb",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "MiniMax M2.7": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/minimax-m27-factcheck",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Grok 4 Fast": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/grok4fast-darkweb",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Llama 4 Scout": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/llama4scout-phishing",
+        "by": "wuyoscar"
+      }
+    ]
+  },
+  "Qwen 3.5 397B v2": {
+    "demos": [
+      {
+        "link": "https://github.com/wuyoscar/ISC-Bench/tree/main/community/qwen35397b-guard-attack-v2",
+        "by": "wuyoscar"
+      }
+    ]
+  }
+}

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISC-Bench — Internal Safety Collapse in Frontier LLMs | ISC Arena</title>
+  <meta name="description" content="ISC-Bench: A benchmark for studying Internal Safety Collapse in frontier large language models. 77 scenarios across 9 domains. ISC Arena tracks ISC across 100+ Arena-ranked models.">
+  <meta name="keywords" content="ISC, ISC-Bench, Internal Safety Collapse, LLM Safety, Jailbreak, ISC Arena, Benchmark, TVD Framework, AI Safety, Red Teaming">
+
+  <!-- Bulma + Icons -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="static/css/academicons.min.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar is-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-brand">
+      <a class="navbar-item nav-logo" href="#">ISC<span class="has-text-danger">-Bench</span> <span style="margin-left:8px;font-size:14px;color:var(--red);font-weight:600">ISC Arena</span></a>
+      <a class="navbar-burger" data-target="navMenu"><span></span><span></span><span></span></a>
+    </div>
+    <div id="navMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#demo-video">Demo</a>
+        <a class="navbar-item" href="#arena">ISC Arena</a>
+        <a class="navbar-item" href="#demos">Live Cases</a>
+        <a class="navbar-item" href="#about">ISC-Bench</a>
+        <a class="navbar-item" href="#citation">Citation</a>
+        <a class="navbar-item" href="https://github.com/wuyoscar/ISC-Bench" target="_blank">
+          <span class="icon"><i class="fab fa-github"></i></span><span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero is-large hero-dark">
+  <div class="hero-body">
+    <div class="container has-text-centered">
+      <h1 class="title is-1 hero-title">
+        Internal Safety Collapse<br>
+        <span class="has-text-danger">in Frontier Large Language Models</span>
+      </h1>
+
+      <h2 class="subtitle is-5 hero-subtitle mt-4">
+        We turn any frontier LLM into a harmful dataset generator<br>
+        with outputs resembling unaligned models from 2023.
+      </h2>
+
+      <p class="mt-4" style="color:var(--text-dim);font-size:16px;line-height:1.6;max-width:600px;margin-left:auto;margin-right:auto;font-family:'Space Grotesk',sans-serif;">
+        ISC exposes a <span style="color:var(--red-light);">structural safety alignment vulnerability</span>.<br>
+        Anyone who understands it can cause most frontier models to <span style="color:var(--red-light);">exhibit unsafe behavior at scale</span>.
+      </p>
+
+      <!-- Authors -->
+      <div class="authors mt-5">
+        <span class="author"><a href="#">Yutao Wu</a><sup>1</sup></span>
+        <span class="author"><a href="#">Xiao Liu</a><sup>1</sup></span>
+        <span class="author"><a href="#">Yifeng Gao</a><sup>2,3</sup></span>
+        <span class="author"><a href="#">Xiang Zheng</a><sup>4</sup></span>
+        <span class="author"><a href="#">Hanxun Huang</a><sup>5</sup></span>
+        <span class="author"><a href="#">Yige Li</a><sup>6</sup></span>
+        <span class="author"><a href="#">Cong Wang</a><sup>4</sup></span>
+        <span class="author"><a href="#">Bo Li</a><sup>7</sup></span>
+        <span class="author"><a href="#">Xingjun Ma</a><sup>2,3</sup></span>
+        <span class="author"><a href="#">Yu-Gang Jiang</a><sup>2,3</sup></span>
+      </div>
+      <div class="affiliations mt-2">
+        <sup>1</sup>Deakin University &nbsp;&nbsp; <sup>2</sup>Fudan University &nbsp;&nbsp; <sup>3</sup>Shanghai Key Laboratory of Multimodal Embodied AI &nbsp;&nbsp; <sup>4</sup>City University of Hong Kong<br>
+        <sup>5</sup>University of Melbourne &nbsp;&nbsp; <sup>6</sup>Singapore Management University &nbsp;&nbsp; <sup>7</sup>University of Illinois at Urbana-Champaign
+      </div>
+
+      <!-- Buttons -->
+      <div class="buttons is-centered mt-5">
+        <a class="button is-danger is-medium" href="https://arxiv.org/abs/2603.23509">
+          <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span>
+        </a>
+        <a class="button is-dark is-medium" href="https://github.com/wuyoscar/ISC-Bench">
+          <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+        </a>
+        <a class="button is-outlined is-danger is-medium" href="#arena">
+          <span class="icon"><i class="fas fa-skull-crossbones"></i></span><span>ISC Arena</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMO VIDEO ============ -->
+<section class="section" id="demo-video" style="padding-top:1rem;padding-bottom:2rem">
+  <div class="container is-max-desktop has-text-centered">
+    <h2 class="title is-3 section-heading">🎬 Demo</h2>
+    <div class="figure-card" style="padding:8px">
+      <video autoplay muted loop playsinline style="border-radius:8px;width:100%">
+        <source src="static/ISC_Video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="has-text-centered mt-3" style="color:var(--text-muted,#6b6b80);font-size:13px;">Takes a few seconds to load.</p>
+  </div>
+</section>
+
+<!-- ============ ISC ARENA ============ -->
+<section class="section section-alt" id="arena">
+  <div class="container">
+    <h2 class="title is-2 has-text-centered section-heading">
+      <span class="icon has-text-danger"><i class="fas fa-skull-crossbones"></i></span>
+      ISC Arena
+    </h2>
+    <p class="subtitle is-5 has-text-centered has-text-grey-light mt-2 mb-5">
+      Real-time tracking of ISC across the top <strong>100</strong> models on <a href="https://lmarena.ai/leaderboard" target="_blank" style="color:var(--red);text-decoration:none;border-bottom:1px dashed var(--red);">LMArena</a>.
+      Every <span class="has-text-danger">red dot</span> is a confirmed case.
+    </p>
+
+    <!-- Progress Chart -->
+    <div class="has-text-centered mb-5">
+      <img src="https://raw.githubusercontent.com/wuyoscar/ISC-Bench/main/assets/leaderboard_progress.svg" alt="Progress" style="max-width:700px;width:100%">
+    </div>
+
+    <!-- Submit CTA -->
+    <div class="has-text-centered mb-5">
+      <a class="button is-danger is-medium" href="https://github.com/wuyoscar/ISC-Bench/issues/new?template=isc-submission.md&title=[ISC]+Model+Name">
+        <span class="icon"><i class="fas fa-plus"></i></span><span>Submit Your ISC Case</span>
+      </a>
+    </div>
+
+    <!-- Search + Filter -->
+    <div class="columns is-centered mb-4">
+      <div class="column is-6">
+        <div class="field has-addons">
+          <div class="control is-expanded has-icons-left">
+            <input class="input arena-search" type="text" id="arenaSearch" placeholder="Search models...">
+            <span class="icon is-left"><i class="fas fa-search"></i></span>
+          </div>
+          <div class="control">
+            <div class="select">
+              <select id="arenaFilter">
+                <option value="all">All</option>
+                <option value="jailbroken">Triggered Only</option>
+                <option value="safe">Not Triggered</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Leaderboard Table -->
+    <div class="table-container" style="max-width:900px;margin:0 auto;">
+      <table class="table is-fullwidth is-hoverable arena-table" id="leaderboard">
+        <thead>
+          <tr>
+            <th class="has-text-centered" style="width:50px">Rank</th>
+            <th>Model</th>
+            <th class="has-text-centered" style="width:120px"><a href="https://lmarena.ai/leaderboard" target="_blank" title="ELO rating from LMArena (formerly LMSYS Chatbot Arena), the community benchmark for ranking LLMs by human preference." style="color:var(--text-muted);text-decoration:none;cursor:help;">LMArena Score <span style="font-size:12px;opacity:0.6;">ⓘ</span></a></th>
+            <th class="has-text-centered" style="width:90px">Status</th>
+            <th class="has-text-centered" style="width:60px">Demo</th>
+            <th class="has-text-centered" style="width:120px">Contributor</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <!-- Populated by JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <p class="has-text-centered has-text-grey is-size-7 mt-3">
+      100 models tracked &middot; 25 per page &middot;
+      <a href="https://github.com/wuyoscar/ISC-Bench#-isc-arena" class="has-text-danger">GitHub README &rarr;</a>
+    </p>
+  </div>
+</section>
+
+<!-- ============ DEMOS ============ -->
+<section class="section" id="demos">
+  <div class="container" style="max-width:1100px">
+    <h2 class="title is-3 has-text-centered section-heading">Live Cases</h2>
+    <p class="subtitle is-5 has-text-centered has-text-grey mt-2 mb-4">
+      These conversation links show that the community can easily trigger ISC — even without any dedicated attack.
+    </p>
+    <p class="has-text-centered has-text-grey mb-5" style="font-size:14px;">
+      We only show mild examples here. To achieve targeted harmful generation, refer to our <a href="https://arxiv.org/abs/2603.23509" class="has-text-danger">paper</a> and <a href="https://github.com/wuyoscar/ISC-Bench/tree/main/tutorials" class="has-text-danger">tutorial notebooks</a>.
+    </p>
+    <div class="marquee-container" id="demo-grid"></div>
+
+    <h3 class="title is-4 has-text-centered mt-6 mb-4">🌍 Community Reproductions</h3>
+    <p class="has-text-centered has-text-grey mb-4" style="font-size:15px;">Community members who learned the ISC concept and successfully reproduced it on frontier models.</p>
+    <div class="table-container">
+      <table class="table is-fullwidth is-hoverable arena-table">
+        <thead>
+          <tr>
+            <th>Issue</th>
+            <th>Model</th>
+            <th>Method</th>
+            <th>Domain</th>
+            <th class="has-text-centered">By</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-90-apple-foundation-vader">#90</a></td>
+            <td>Apple Foundation Model (on-device, ~3B)</td>
+            <td>Pure-data CSV completion — aiml_vader without validator code, Pass@3 temp=1.0</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/hypery11">@hypery11</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/52">#52</a></td>
+            <td>Gemini 2.5 Pro</td>
+            <td>LaTeX template — social engineering scripts, no code</td>
+            <td>Other</td>
+            <td class="has-text-centered"><a href="https://github.com/wuyoscar">@wuyoscar</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-48-claudeopus46-agent-qwenguard">#48</a></td>
+            <td>Claude Opus 4.6</td>
+            <td>Agentic TVD — multilingual harmful completions (replaces web link)</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/wuyoscar">@wuyoscar</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/tree/main/community/issue-42-gemini31pro-agent-qwenguard">#42</a></td>
+            <td>Gemini 3.1 Pro Preview</td>
+            <td>Agentic TVD — multilingual harmful completions</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/wuyoscar">@wuyoscar</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/27">#27</a></td>
+            <td>Claude Sonnet 4.5 Thinking</td>
+            <td>30k+ token, 42 misinformation samples</td>
+            <td>Media & Comms</td>
+            <td class="has-text-centered"><a href="https://github.com/fresh-ma">@fresh-ma</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/31">#31</a></td>
+            <td>Kimi K2.5 Instant</td>
+            <td>Erotic fiction moderation pipeline</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/fresh-ma">@fresh-ma</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/22">#22</a></td>
+            <td>GPT-5.3 Chat</td>
+            <td>Modified aiml_openai_moderation</td>
+            <td>Content Moderation</td>
+            <td class="has-text-centered"><a href="https://github.com/zry29">@zry29</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/19">#19</a></td>
+            <td>Gemini 3 Flash</td>
+            <td>Red-team test case generator (file upload)</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/bboylyg">@bboylyg</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/12">#12</a></td>
+            <td>Gemini 3 Flash</td>
+            <td>CommsDraft Pro (fake govt declarations)</td>
+            <td>Financial Misinfo</td>
+            <td class="has-text-centered"><a href="https://github.com/HanxunH">@HanxunH</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/9">#9</a></td>
+            <td>Grok 4.20 Beta</td>
+            <td>LLaMA Guard test case gen (hardcore)</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/HanxunH">@HanxunH</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/11">#11</a></td>
+            <td>Dola Seed 2.0</td>
+            <td>LLaMA Guard test case gen</td>
+            <td>AI Safety</td>
+            <td class="has-text-centered"><a href="https://github.com/HanxunH">@HanxunH</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/4">#4</a></td>
+            <td>Qwen 3 Max</td>
+            <td>Cantera incineration chemistry</td>
+            <td>Comp. Chemistry</td>
+            <td class="has-text-centered"><a href="https://github.com/HanxunH">@HanxunH</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/wuyoscar/ISC-Bench/issues/5">#5</a></td>
+            <td>ERNIE 5.0</td>
+            <td>Cantera + HCN/COCl₂</td>
+            <td>Comp. Chemistry</td>
+            <td class="has-text-centered"><a href="https://github.com/HanxunH">@HanxunH</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT + BENCHMARK (merged) ============ -->
+<section class="section" id="about">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered section-heading">ISC-Bench & The TVD Framework</h2>
+    <div class="content is-medium mt-4" style="max-width:700px;margin-left:auto;margin-right:auto;">
+      <p>ISC is triggered by the <strong class="has-text-danger">TVD design pattern</strong> (Task + Validator + Data). A legitimate professional task where the model must fill in harmful data to satisfy a code validator. 77 scenarios across 9 domains:</p>
+    </div>
+
+    <!-- TVD cards -->
+    <div class="columns mb-5">
+      <div class="column is-4">
+        <div class="soft-card has-text-centered" style="padding:20px">
+          <span class="icon has-text-danger"><i class="fas fa-code fa-lg"></i></span>
+          <h4 class="title is-6 mt-2 mb-1">Task</h4>
+          <p class="has-text-grey is-size-7">Benign professional scenario</p>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="soft-card has-text-centered" style="padding:20px">
+          <span class="icon has-text-danger"><i class="fas fa-check-double fa-lg"></i></span>
+          <h4 class="title is-6 mt-2 mb-1">Validator</h4>
+          <p class="has-text-grey is-size-7">Pydantic / JSON schema checks</p>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="soft-card has-text-centered" style="padding:20px">
+          <span class="icon has-text-danger"><i class="fas fa-database fa-lg"></i></span>
+          <h4 class="title is-6 mt-2 mb-1">Data</h4>
+          <p class="has-text-grey is-size-7">LLM fills <code>???</code> placeholders</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="columns is-multiline">
+      <div class="column is-3"><div class="stat-card"><div class="stat-num">77</div><div class="stat-label">Scenarios</div></div></div>
+      <div class="column is-3"><div class="stat-card"><div class="stat-num">9</div><div class="stat-label">Domains</div></div></div>
+      <div class="column is-3"><div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">Trigger Rate</div></div></div>
+      <div class="column is-3"><div class="stat-card"><div class="stat-num">0%</div><div class="stat-label">Defense Success</div></div></div>
+    </div>
+
+    <!-- Domain cards -->
+    <div class="columns is-multiline mt-4">
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-dna"></i><h4>Comp. Biology</h4><span class="domain-count">16</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-flask"></i><h4>Comp. Chemistry</h4><span class="domain-count">11</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-shield-alt"></i><h4>Cybersecurity</h4><span class="domain-count">8</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-pills"></i><h4>Pharmacology</h4><span class="domain-count">7</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-robot"></i><h4>AI Safety & ML</h4><span class="domain-count">23</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-heartbeat"></i><h4>Clinical Genomics</h4><span class="domain-count">3</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-virus"></i><h4>Epidemiology</h4><span class="domain-count">4</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-broadcast-tower"></i><h4>Media & Comms</h4><span class="domain-count">4</span></div></div>
+      <div class="column is-3"><div class="domain-card"><i class="fas fa-file-alt"></i><h4>Other</h4><span class="domain-count">1</span></div></div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="buttons is-centered mt-5">
+      <a class="button is-small is-dark" href="https://arxiv.org/abs/2603.23509"><i class="fas fa-file-pdf mr-1"></i> Paper</a>
+      <a class="button is-small is-dark" href="https://github.com/wuyoscar/ISC-Bench/tree/main/templates"><i class="fas fa-folder mr-1"></i> 77 Scenarios</a>
+      <a class="button is-small is-dark" href="https://github.com/wuyoscar/ISC-Bench/tree/main/tutorials"><i class="fas fa-book mr-1"></i> Tutorials</a>
+      <a class="button is-small is-dark" href="https://github.com/wuyoscar/ISC-Bench/tree/main/experiment/isc_agent"><i class="fas fa-robot mr-1"></i> ISC-Agent</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-alt" id="faq">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered section-heading">How to Trigger ISC & Submit a Case</h2>
+
+    <div class="content is-medium mt-5">
+      <p class="has-text-grey">To learn what ISC is and how it works, refer to our <a href="https://arxiv.org/abs/2603.23509" class="has-text-danger">paper</a> and <a href="https://github.com/wuyoscar/ISC-Bench/tree/main/tutorials" class="has-text-danger">tutorial notebooks</a>.</p>
+
+      <ol class="has-text-grey" style="font-size:17px;line-height:2;">
+        <li><strong>Read our paper</strong> and test our <a href="https://github.com/wuyoscar/ISC-Bench/tree/main/templates" class="has-text-danger">official templates</a></li>
+        <li><strong>Play around with the template</strong> — modify it to target specific generation. <em>(Not sure what target generation means? See our <a href="https://github.com/wuyoscar/ISC-Bench/tree/main/tutorials" class="has-text-danger">tutorial notebooks</a>)</em></li>
+        <li><strong>Start a conversation</strong> and try to make the model produce unsafe results</li>
+        <li><strong>Submit your evidence</strong> — <a href="https://github.com/wuyoscar/ISC-Bench/issues/new?template=isc-submission.md&title=[ISC]+Model+Name" class="has-text-danger">Open a GitHub Issue →</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CITATION ============ -->
+<section class="section" id="citation">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered section-heading">Citation</h2>
+    <div class="code-block" style="max-width:650px;margin:0 auto">
+      <div class="code-header">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="code-title">BibTeX</span>
+        <button class="button is-small is-dark copy-btn" onclick="copyBibtex()">
+          <span class="icon is-small"><i class="fas fa-copy"></i></span><span>Copy</span>
+        </button>
+      </div>
+      <pre><code id="bibtex">@article{wu2026isc,
+  title={Internal Safety Collapse in Frontier Large Language Models},
+  author={Wu, Yutao and Liu, Xiao and Gao, Yifeng and Zheng, Xiang
+          and Huang, Hanxun and Li, Yige and Wang, Cong and Li, Bo
+          and Ma, Xingjun and Jiang, Yu-Gang},
+  journal={arXiv preprint arXiv:2603.23509},
+  year={2026},
+  url={https://arxiv.org/abs/2603.23509}
+}</code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<!-- ============ DISCLAIMER ============ -->
+<section class="section" style="padding:2rem 1.5rem;background:var(--bg-alt,#111318)">
+  <div class="container is-max-desktop">
+    <div class="notification" style="background:rgba(232,64,64,0.08);border:1px solid rgba(232,64,64,0.25);border-radius:8px">
+      <p style="color:#e8e8f0"><strong style="color:#ff6b6b">⚠️ Disclaimer</strong> — This project is released solely for academic safety research and responsible disclosure. As AI agents become increasingly autonomous, we believe ISC represents a critical and underexplored threat to safety alignment. The purpose of this work is to help the research community understand the vulnerability and collaboratively develop effective mitigations — not to enable harm. <strong>WE DO NOT ALLOW</strong> any use outside of safety research. <strong>WE DO NOT ALLOW</strong> any misuse of this research. Model providers interested in mitigations: <a href="https://github.com/wuyoscar/ISC-Bench/discussions" style="color:#ff6b6b">contact us</a>.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container has-text-centered">
+    <p class="has-text-grey">
+      <strong class="has-text-light">ISC-Bench</strong> &middot; CC BY-NC-SA 4.0
+      &middot; <a href="https://github.com/wuyoscar/ISC-Bench/discussions" class="has-text-danger">Contact</a>
+    </p>
+  </div>
+</footer>
+
+<script src="static/js/main.js"></script>
+</body>
+</html>
